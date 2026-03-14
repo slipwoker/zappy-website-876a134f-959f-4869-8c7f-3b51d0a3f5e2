@@ -1,0 +1,79 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Where Pacific Northwest creativity meets military-grade security. Human-crafted digital assets with blockchain IP protection for boutique agencies and indie inventors.
+
+### Ecosystem
+https://example.com/ecosystem
+Explore our three-vertical ecosystem blending emotional micro-mascots with enterprise-grade vaulting. Digital asset vault for creative businesses built differently.
+
+### Golden Sample
+https://example.com/golden-sample
+Blockchain-timestamped vaulting that proves ownership before you launch. Golden Sample secures your creative work with military-grade protection and immutable proof.
+
+### Contact
+https://example.com/contact
+Ready to vault your vision? Connect with our Pacific Northwest team to discuss custom digital assets, IP protection, and cyber-woodland solutions for your brand.
+
+### Products
+https://example.com/products
+Our Products - PNWCreativeSoulDesigns
+
+### Cart
+https://example.com/cart
+Your Cart
+
+### Checkout
+https://example.com/checkout
+Checkout
+
+### Login
+https://example.com/login
+Customer Login
+
+### Account
+https://example.com/account
+My Account
+
+### Order Success
+https://example.com/order-success
+Thank you for your order
+
+### Product Detail
+https://example.com/product/:slug
+Product Details - PNWCreativeSoulDesigns
+
+### Category
+https://example.com/category/:slug
+Products - PNWCreativeSoulDesigns
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
